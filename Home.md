@@ -20,3 +20,10 @@ http://empresa2.localhost:8080/multi-tenancy/
 
 Note-se que o que vai diferenciar os inquilinos (tenant) são as urls, mais especificamente **empresa1** e **empresa2**.
 
+As principais configurações estão nos arquivos: BaseModel.java, BaseDAO.java, SelecionadorDeEmpresa.
+
+Referências: 
+
+Sysmagazine geek daily blog, Multitenancy through JPA+Hibernate: acesso http://sysmagazine.com/posts/113721/ em 13/10/2015.
+Caelum blog, Exclusão lógica utilizando Hibernate: acesso http://blog.caelum.com.br/exclusao-logica-utilizando-hibernate/ em 13/10/2015.
+Hibernate Manual, HIBERNATE - Hibernate Developer Guide: acesso http://docs.jboss.org/hibernate/orm/4.3/devguide/en-US/html/ch16.html em 13/10/2015.
