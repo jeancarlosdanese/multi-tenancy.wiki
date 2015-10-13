@@ -13,6 +13,10 @@ Também é necessário configurar o arquivo hosts, no Linux este está em /etc/h
 
 127.0.0.1	localhost.localdomain localhost **empresa1.localhost** **empresa2.localhost**
 
+Depois de instalado o projeto e executado o mesmo poderá ser acessado através das duas urls:
 
+http://empresa1.localhost:8080/multi-tenancy/
+http://empresa2.localhost:8080/multi-tenancy/
 
+Note-se que o que vai diferenciar os inquilinos (tenant) são as urls, mais especificamente **empresa1** e **empresa2**.
 
